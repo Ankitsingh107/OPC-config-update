@@ -106,12 +106,12 @@
     "LAST_CHANCE_FONT": "#010414",
     "FREE_TO_WATCH": "#EBEBEBE5",
     "FREE_TO_WATCH_FONT": "#010414",
-    "SUBSCRIBE": "#EBEBEBE5",
-    "SUBSCRIBE_FONT": "#010414",
+    "SUBSCRIBE": "#3679F6",
+    "SUBSCRIBE_FONT": "#EBEBEB",
     "LIVE": "#FF0059",
     "LIVE_FONT": "#EBEBEB",
-    "ON_AIR": "#FFFFFF1A",
-    "ON_AIR_FONT": "#FFFFFFB2",
+    "ON_AIR": "#FF0059",
+    "ON_AIR_FONT": "#EBEBEB",
     "NEW": "#E6007D",
     "NEW_FONT": "#EBEBEB",
     "NEW_EPISODE": "#E6007D",
@@ -155,5 +155,6 @@
   "railImageOptimisation": {
     "enabled": true,
     "quality": "auto"
-  }
+  },
+  "authRetryLimit": 1
 }
