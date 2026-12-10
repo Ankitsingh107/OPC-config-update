@@ -38,14 +38,14 @@
     "search": {
       "autoComplete": {
         "page": "",
-        "suggestionStartChar": 0,
+        "suggestionStartChar": 1,
         "uc": ""
       },
       "globalSearch": {
         "fuzzyEnabled": true,
         "page": "",
         "refUsecase": "search/search",
-        "searchStartChar": 0,
+        "searchStartChar": 2,
         "uc": ""
       }
     },
